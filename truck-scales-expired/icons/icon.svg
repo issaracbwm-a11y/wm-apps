@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- ไอคอนแผนที่เครื่องชั่งรถยนต์หมดอายุ: แผนที่ + หมุดที่มีรถบรรทุกบนแท่นชั่ง + ป้ายหมดอายุสีแดง (ออกแบบเอง) -->
+  <rect width="512" height="512" fill="#0f4a3c"/>
+  <path d="M64 150 L176 116 L304 150 L448 116 V410 L304 444 L176 410 L64 444 Z" fill="#e8efe9"/>
+  <path d="M176 116 V410 L64 444 V150 Z" fill="#d3ded6"/>
+  <path d="M304 150 L448 116 V410 L304 444 Z" fill="#d3ded6"/>
+  <path d="M80 380 C150 340 170 300 240 300 S340 330 430 250" fill="none" stroke="#9fb7aa" stroke-width="14" stroke-linecap="round"/>
+  <circle cx="108" cy="250" r="14" fill="#e8860c"/><circle cx="404" cy="330" r="14" fill="#e5534b"/><circle cx="352" cy="188" r="12" fill="#e5534b"/>
+  <path d="M256 418 C218 364 162 306 162 238 A94 94 0 0 1 350 238 C350 306 294 364 256 418 Z" fill="#e5534b" stroke="#0f4a3c" stroke-width="10"/>
+  <circle cx="256" cy="238" r="68" fill="#0f4a3c"/>
+  <g fill="#ffffff">
+    <rect x="206" y="210" width="62" height="38" rx="4"/>
+    <path d="M272 220 h22 l14 18 v10 h-36 z"/>
+    <rect x="198" y="262" width="116" height="12" rx="3"/>
+    <rect x="204" y="274" width="10" height="10"/><rect x="298" y="274" width="10" height="10"/>
+  </g>
+  <rect x="280" y="225" width="14" height="10" rx="2" fill="#0f4a3c"/>
+  <circle cx="222" cy="252" r="9" fill="#0f4a3c" stroke="#ffffff" stroke-width="5"/>
+  <circle cx="292" cy="252" r="9" fill="#0f4a3c" stroke="#ffffff" stroke-width="5"/>
+  <circle cx="392" cy="128" r="58" fill="#e5534b" stroke="#0f4a3c" stroke-width="10"/>
+  <path d="M392 94 v40" stroke="#fff" stroke-width="16" stroke-linecap="round"/>
+  <circle cx="392" cy="160" r="9" fill="#fff"/>
+</svg>
